@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naish | Skills</title>
+    <link rel="stylesheet" href="my.css">
+</head>
+<body>
+
+<header>
+    <h1>NAISH KUMAR</h1>
+    <p>Computer Systems Student | Aspiring IT Professional</p>
+</header>
+
+<nav class="nav">
+    <div class="nav-container">
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html" class="active">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="hobbies.html">Interests</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section>
+
+    <h2>Skills</h2>
+
+    <h3>Technical Skills</h3>
+    <ul>
+        <li><strong>Operating Systems:</strong> Windows, Linux</li>
+        <li><strong>Networking:</strong> Cisco Packet Tracer, Nmap, Wireshark, SNMP</li>
+        <li><strong>Databases:</strong> Microsoft SQL Server, Odoo ERP</li>
+        <li><strong>Programming:</strong> Python, SQL, HTML, CSS, basic JavaScript</li>
+        <li><strong>Tools:</strong> Hiren’s BootCD, Tronscript, Sysinternals, Nirsoft utilities</li>
+    </ul>
+
+    <h3>Soft Skills</h3>
+    <ul>
+        <li>Communication &amp; Teamwork</li>
+        <li>Critical Thinking &amp; Problem Solving</li>
+        <li>Leadership &amp; Time Management</li>
+        <li>Organisation &amp; Customer Service</li>
+    </ul>
+
+
+    <div class="sub-nav">
+        <a href="index.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="hobbies.html">Interests</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+</section>
+
+<footer>
+    &copy;NaishKumar
+</footer>
+
+<script>
+function toggleMenu() {
+    document.querySelector('.nav-links').classList.toggle('show');
+}
+</script>
+
+</body>
+</html>
